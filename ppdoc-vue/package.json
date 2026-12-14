@@ -65,5 +65,9 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "webpack-dev-middleware": "^7.4.6"
+  }
 }
